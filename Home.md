@@ -22,6 +22,9 @@ Wireframes
 An one page app that will have Google Map Api + Javascripts. A big map by using Google API, and interactions with toggle buttons/sliding bars. A drop down button for selections. 
 
 
+
+
+
 Architecture and Technologies: 
 
 - Google Map API. 
