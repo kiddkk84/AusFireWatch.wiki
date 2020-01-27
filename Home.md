@@ -3,7 +3,8 @@ AusFireWatch is a data visulization App to show the deverstating wild fires buri
 
 
 Functionality & MVP
-users will be able to:
+
+  users will be able to:
 
 - see locations  
 - select/center a specific area of the map
