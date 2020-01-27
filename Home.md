@@ -19,8 +19,10 @@ In addition, this project will include:
 
 Wireframes
 
-An one page app that will have Google Map Api + Javascripts. A big map by using Google API, and interactions with toggle buttons/sliding bars. A drop down button for selections. 
+An one page app that will have Google Map Api + Javascripts. A big map by using Google API, and interactions with toggle buttons/sliding bars. A drop-down button for selections. On the right side, there will be a dropdown menu to show selections ,and a data rage area to enter a time period. 
 
+
+![](https://user-images.githubusercontent.com/56278680/73220192-bd567c80-4112-11ea-9a98-1e2d014abd42.png)
 
 
 
